@@ -1,9 +1,28 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
 [project]
-name = "triton-tutorial"
+name = "triton-ir-dump"
 version = "0.1.0"
-description = "Add your description here"
+description = "Dump Triton kernel IR artifacts (TTIR, LLIR, PTX, CUBIN) with a simple decorator."
 readme = "README.md"
+license = { text = "MIT" }
 requires-python = ">=3.12"
+keywords = ["triton", "ir", "ttir", "llir", "ptx", "gpu"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Compilers",
+]
 dependencies = [
+    "numpy>=2.4.4",
+    "torch>=2.11.0",
     "triton>=3.6.0",
 ]
+
+[tool.hatch.build.targets.wheel]
+packages = ["triton_ir_dump"]

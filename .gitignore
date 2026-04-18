@@ -1,10 +1,28 @@
-# Python-generated files
+# Python artifacts
 __pycache__/
-*.py[oc]
+*.py[cod]
+*.so
+*.egg-info/
 build/
 dist/
-wheels/
-*.egg-info
 
 # Virtual environments
-.venv
+.venv/
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+uv.lock
+
+# Triton and IR outputs
+cache/
+triton_ir/
+*_kernel_ir/
+*.ttir
+*.ttgir
+*.llir
+*.ptx
+*.cubin
+*.sass
+*.source
