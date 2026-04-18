@@ -19,8 +19,15 @@ This package makes that workflow simple and repeatable.
 ## Installation
 
 ```bash
+pip install -r requirements.txt
 pip install -e .
 ```
+
+Required packages:
+
+- `triton>=3.6.0`
+- `torch>=2.11.0`
+- `numpy>=2.4.4`
 
 ## Platform Status
 
@@ -60,7 +67,7 @@ After launch, compiled artifacts are copied into `./artifacts/add_kernel`.
 Run the bundled example:
 
 ```bash
-uv run python examples/add_kernel_example.py
+python examples/add_kernel_example.py
 ```
 
 The script validates kernel output and prints the artifact output directory.

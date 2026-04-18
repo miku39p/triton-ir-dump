@@ -5,13 +5,9 @@ Thanks for your interest in improving `triton-ir-dump`.
 ## Development setup
 
 ```bash
-uv sync
+python -m venv .venv
 source .venv/bin/activate
-```
-
-Or use pip:
-
-```bash
+pip install -r requirements.txt
 pip install -e .
 ```
 
